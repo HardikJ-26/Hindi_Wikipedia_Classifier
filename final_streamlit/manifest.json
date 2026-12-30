@@ -1,0 +1,8 @@
+{
+  "winner_by_test_f1_macro": "LinearSVC",
+  "streamlit_model_key": "LinearSVC_cal",
+  "supports_predict_proba": true,
+  "requires_tfidf_vectorizer": true,
+  "vectorizer_present": true,
+  "default_confidence_threshold": 0.45
+}
